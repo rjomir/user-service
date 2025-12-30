@@ -132,3 +132,9 @@ dist
 
 
 /src/generated/prisma
+
+# Prisma
+/prisma/seed.js
+/prisma/seed.js.map
+/prisma/seed.d.ts
+/prisma/seed.d.ts.map

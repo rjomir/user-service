@@ -25,5 +25,6 @@
     "experimentalDecorators": true,
     "esModuleInterop": true
   },
-  "exclude": ["prisma.config.ts", "dist", "node_modules", "vitest.config.ts", "src/**/*.test.ts"]
+  "include": ["src/**/*"],
+  "exclude": ["dist", "node_modules", "vitest.config.ts", "src/**/*.test.ts"]
 }

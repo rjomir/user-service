@@ -1,5 +1,30 @@
 /**
  * @swagger
+ * /:
+ *   get:
+ *     tags:
+ *       - Health
+ *     summary: API Health Check and Welcome
+ *     responses:
+ *       200:
+ *         description: API is running
+ *         content:
+ *           application/json:
+ *             schema:
+ *               type: object
+ *               properties:
+ *                 status:
+ *                   type: string
+ *                 message:
+ *                   type: string
+ *                 version:
+ *                   type: string
+ *                 docs:
+ *                   type: string
+ */
+
+/**
+ * @swagger
  * /api/v1/users:
  *   get:
  *     tags:
