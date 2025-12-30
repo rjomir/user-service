@@ -1,0 +1,10 @@
+node_modules
+dist
+npm-debug.log
+.git
+.github
+.env
+Dockerfile
+.dockerignore
+vitest.config.ts
+src/**/*.test.ts
